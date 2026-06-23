@@ -69,7 +69,7 @@ if st.button("✨ Ambil Prompt Gambar"):
                 """
 
                 # Panggil model Gemini
-                model = genai.GenerativeModel("gemini-1.5-flash")
+                model = genai.GenerativeModel("gemini-2.5-flash")
                 response = model.generate_content(instruksi_ke_ai)
                 
                 # Tampilkan hasil di web
